@@ -1,0 +1,4 @@
+component,total_tests,models_fit,original_significant,adjusted_significant,adjusted_positive,adjusted_negative,retained_original_sign_and_significance,original_significant_lost,median_adjusted_sex_percent,median_male_higher_percent,median_female_higher_percent,median_joint_partial_r2_pct
+age,90,90,79.0,71,33.0,38.0,65.0,14.0,,,,
+sex,90,90,37.0,13,7.0,6.0,9.0,28.0,9.573172242095488,20.528703599071076,-16.35867018507507,
+age_and_sex_joint,90,90,,73,,,,,,,,2.149213538534889

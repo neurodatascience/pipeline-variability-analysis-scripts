@@ -1,0 +1,2 @@
+rvd_rows,zero_rvd_count,log_offset,log_response,sex_coding,age_unit,correction_tests_per_family,model,robust_se,robust_tests,partial_r2,delta_r2
+453330,13,1.803906303606851e-07,log(rvd+offset),0=female;1=male,years,90,log_rvd ~ age_years + male + C(dataset),cluster(dataset::subject),cluster Wald F (G-1 denominator df),(SSR_reduced-SSR_full)/SSR_reduced,R2_full-R2_reduced
